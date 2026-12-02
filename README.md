@@ -250,18 +250,6 @@ All experiments use publicly available benchmarks under sequence-disjoint splits
 
 ## Citation
 
-<<<<<<< HEAD
-If you find BridgeTrack useful in your research, please consider citing:
-
-```bibtex
-@article{wang2026bridgetrack,
-  title   = {BridgeTrack: Sonar-Guided Underwater Visual Tracking across Optical Blackouts},
-  author  = {Wang, Zhuo and Wu, Wenji and Zhu, Zhongben and Mu, Xiaokai},
-  journal = {Knowledge-Based Systems},
-  year    = {2026},
-  note    = {Preprint}
-}
-```
 =======
 <div align="center">
   <img src="assets/tracking_vis.png" width="96%" alt="Qualitative Tracking Comparisons">
@@ -272,7 +260,6 @@ If you find BridgeTrack useful in your research, please consider citing:
   <br>
   <sub><b>Figure 9.</b> Raw CENTER localization response maps comparing DropTrack and BridgeTrack (Ours) on four recovery frames, demonstrating sharpened unimodal target activation and distractor suppression directly at the feature representation level.</sub>
 </div>
->>>>>>> 123ddd812cc51fb2cccbef9e8352ffe8f2ce2499
 
 ---
 
