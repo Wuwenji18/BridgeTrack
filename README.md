@@ -248,22 +248,6 @@ All experiments use publicly available benchmarks under sequence-disjoint splits
 
 ---
 
-## Citation
-
-If you find BridgeTrack useful in your research, please consider citing:
-
-```bibtex
-@article{wang2026bridgetrack,
-  title   = {BridgeTrack: Sonar-Guided Underwater Visual Tracking across Optical Blackouts},
-  author  = {Wang, Zhuo and Wu, Wenji and Zhu, Zhongben and Mu, Xiaokai},
-  journal = {Knowledge-Based Systems},
-  year    = {2026},
-  note    = {Preprint}
-}
-```
-
----
-
 ## Acknowledgments
 
 This work was supported by the **National Natural Science Foundation of China under Grant U26A20773**.
