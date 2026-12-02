@@ -250,6 +250,7 @@ All experiments use publicly available benchmarks under sequence-disjoint splits
 
 ## Citation
 
+<<<<<<< HEAD
 If you find BridgeTrack useful in your research, please consider citing:
 
 ```bibtex
@@ -261,6 +262,17 @@ If you find BridgeTrack useful in your research, please consider citing:
   note    = {Preprint}
 }
 ```
+=======
+<div align="center">
+  <img src="assets/tracking_vis.png" width="96%" alt="Qualitative Tracking Comparisons">
+  <br>
+  <sub><b>Figure 8.</b> Qualitative recovery trajectories across eight challenging underwater segments (T01–T08) spanning visually similar distractors (T01), turbid low-contrast water (T03, T05), large cross-gap displacement (T02, T06), and partial boundary entry (T04, T07, T08).</sub>
+  <br><br>
+  <img src="assets/center_response.png" width="96%" alt="CENTER Localization Response Maps">
+  <br>
+  <sub><b>Figure 9.</b> Raw CENTER localization response maps comparing DropTrack and BridgeTrack (Ours) on four recovery frames, demonstrating sharpened unimodal target activation and distractor suppression directly at the feature representation level.</sub>
+</div>
+>>>>>>> 123ddd812cc51fb2cccbef9e8352ffe8f2ce2499
 
 ---
 
